@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<registryObjects xmlns="http://ands.org.au/standards/rif-cs/registryObjects" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ands.org.au/standards/rif-cs/registryObjects http://services.ands.org.au/home/orca/schemata/registryObjects.xsd">
+  <registryObject group="Commonwealth Scientific and Industrial Research Organisation">
+    <key>102.100.100/52546</key>
+    <originatingSource>https://data.csiro.au/dap/</originatingSource>
+    <collection type="dataset" dateAccessioned="2021-03-01T11:33:23+11:00">
+      <identifier type="local">102.100.100/52546</identifier>
+      <identifier type="doi">10.25919/5d22d20bc543e</identifier>
+      <name type="primary">
+        <namePart>Silver Nanoparticle Data Set</namePart>
+      </name>
+      <location>
+        <address>
+          <electronic type="url">
+            <value>http://hdl.handle.net/102.100.100/52546?index=1</value>
+          </electronic>
+        </address>
+      </location>
+      <citationInfo>
+        <citationMetadata>
+          <identifier type="doi">10.25919/5d22d20bc543e</identifier>
+          <title>Silver Nanoparticle Data Set</title>
+          <version>v3</version>
+          <publisher>Commonwealth Scientific and Industrial Research Organisation (CSIRO)</publisher>
+          <contributor seq="1">
+            <namePart type="family">Barnard</namePart>
+            <namePart type="given">Amanda</namePart>
+          </contributor>
+          <contributor seq="2">
+            <namePart type="family">Sun</namePart>
+            <namePart type="given">Baichuan</namePart>
+          </contributor>
+          <contributor seq="3">
+            <namePart type="family">Motevalli Soumehsaraei</namePart>
+            <namePart type="given">Benyamin</namePart>
+          </contributor>
+          <contributor seq="4">
+            <namePart type="family">Opletal</namePart>
+            <namePart type="given">George</namePart>
+          </contributor>
+          <date type="publicationDate">2019-07-08</date>
+        </citationMetadata>
+      </citationInfo>
+      <relatedObject>
+        <key>csiro:d6d96d45-319e-4071-b12e-8227e36f89fa</key>
+        <relation type="hasPrincipalInvestigator" />
+      </relatedObject>
+      <relatedObject>
+        <key>csiro:R-90760_IRP</key>
+        <relation type="hasAssociationWith" />
+      </relatedObject>
+      <relatedObject>
+        <key>csiro:PartyGroup</key>
+        <relation type="isManagedBy" />
+      </relatedObject>
+      <subject type="local">materials, molecules, molecular, nanoparticle, nanostructure, computational, DFT, simulation, results, silver</subject>
+      <subject type="anzsrc-for">100708</subject>
+      <subject type="anzsrc-for">100799</subject>
+      <subject type="anzsrc-for">080199</subject>
+      <subject type="anzsrc-for">080109</subject>
+      <subject type="anzsrc-for">020403</subject>
+      <subject type="anzsrc-for">020499</subject>
+      <subject type="anzsrc-for">030799</subject>
+      <subject type="anzsrc-for">030307</subject>
+      <description type="brief">This is a set of silver nanoparticle FINAL CONFIGURATIONS, for use in data driven studies. These structures have been optimized (fully relaxed) using Density Functional Tight Binding.  Sizes range from 13 atoms to 2947 atoms, with a variety of shapes as described in the accompanying metadata file.  
+
+All files are in XYZ format, and the naming convention is defined in the accompanying spreadsheet that lists all of the structural, statistical and energetic properties, as well as in the meta data file.  This spreadsheet and meta data file is available in the Supporting Attachments.</description>
+      <description type="lineage">Simulated by Amanda Barnard  for the purposes of studying the impact of polydispersivity on the properties of silver nanoparticle ensembles.</description>
+      <relatedInfo type="">
+        <identifier type="uri">http://www.dftb.org/home/</identifier>
+        <title>DFTB+ Homepage</title>
+        <notes>Information on DFTB+, the package used to generate this data</notes>
+      </relatedInfo>
+      <relatedInfo type="">
+        <identifier type="uri">http://www.dftb-plus.info/</identifier>
+        <title>DFTB+ Information</title>
+        <notes>Information on the DFTB method, and access to the code.</notes>
+      </relatedInfo>
+      <rights>
+        <rightsStatement>All Rights (including copyright) CSIRO 2017.</rightsStatement>
+        <licence type="CSIRO Data Licence" rightsUri="https://confluence.csiro.au/display/daphelp/CSIRO+Data+Licence">CSIRO Data Licence</licence>
+        <accessRights type="open">Data is accessible online and may be reused in accordance with licence conditions</accessRights>
+      </rights>
+    </collection>
+  </registryObject>
+</registryObjects>
+
